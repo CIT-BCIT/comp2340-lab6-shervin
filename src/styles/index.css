@@ -86,7 +86,7 @@ body {
     width: var(--dimension);
     height: var(--dimension);
     background: linear-gradient(45deg, #ff6633, #cc3300);
-}   
+}
 
 #jupiter-orbit {
     width: 660px;
@@ -101,7 +101,7 @@ body {
     width: var(--dimension);
     height: var(--dimension);
     background: linear-gradient(45deg, #ffcc99, #cc9966);
-}   
+}
 
 #saturn-orbit {
     width: 800px;
@@ -116,7 +116,7 @@ body {
     width: var(--dimension);
     height: var(--dimension);
     background: linear-gradient(45deg, #ffddaa, #f4afaf);
-}   
+}
 
 #uranus-orbit {
     width: 920px;
@@ -131,7 +131,7 @@ body {
     width: var(--dimension);
     height: var(--dimension);
     background: linear-gradient(45deg, #66ccff, #3399ff);
-} 
+}
 
 #neptune-orbit {
     width: 1040px;
@@ -150,6 +150,39 @@ body {
 
 .orbit {
     animation: rotate linear infinite;
+}
+
+/* Style each star */
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: rgb(255, 255, 255);
+    border-radius: 50%;
+    opacity: 33; /* start dim */
+    animation: flicker 3s infinite ease-in-out;
+}
+
+/* Flicker animation using opacity */
+@keyframes flicker {
+    0% {
+        opacity: 0.1;
+    }
+    20% {
+        opacity: 0.8;
+    }
+    40% {
+        opacity: 0.3;
+    }
+    60% {
+        opacity: 1;
+    }
+    80% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 0.1;
+    }
 }
 
 @keyframes rotate {
